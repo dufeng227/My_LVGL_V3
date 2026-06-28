@@ -1,0 +1,48 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# STM32CubeIDE / Eclipse local metadata
+.settings/
+.metadata/
+
+# CMake build outputs
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+cmake-build-*/
+
+# Generic embedded build outputs
+*.axf
+*.bin
+*.crf
+*.d
+*.dep
+*.elf
+*.hex
+*.htm
+*.lnp
+*.lst
+*.map
+*.o
+*.obj
+
+# Keil MDK local/user files and target output
+MDK-ARM/STM32H750XBH6/
+MDK-ARM/*.uvgui.*
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/JLinkSettings.ini
+MDK-ARM/rebuild_log.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
